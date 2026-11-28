@@ -1,0 +1,1 @@
+import MissionV10 from '@/features/studies/MissionV10';export default async function Page({params}:{params:Promise<{projectId:string}>}){const{projectId}=await params;return <MissionV10 projectId={projectId}/>}

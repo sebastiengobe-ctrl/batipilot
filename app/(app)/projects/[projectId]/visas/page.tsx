@@ -1,0 +1,1 @@
+import VisasV10 from '@/features/site/VisasV10';export default async function Page({params}:{params:Promise<{projectId:string}>}){const{projectId}=await params;return <VisasV10 projectId={projectId}/>}

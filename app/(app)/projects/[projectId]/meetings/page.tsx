@@ -1,0 +1,1 @@
+import MeetingsV10 from '@/features/site/MeetingsV10';export default async function Page({params}:{params:Promise<{projectId:string}>}){const{projectId}=await params;return <MeetingsV10 projectId={projectId}/>}

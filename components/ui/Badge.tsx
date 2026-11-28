@@ -1,4 +1,4 @@
-﻿import type { ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 type BadgeTone = 'neutral' | 'info' | 'success' | 'warning' | 'danger';
 

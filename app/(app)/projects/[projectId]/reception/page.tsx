@@ -1,0 +1,1 @@
+import ReceptionV10 from '@/features/reception/ReceptionV10';export default async function Page({params}:{params:Promise<{projectId:string}>}){const{projectId}=await params;return <ReceptionV10 projectId={projectId}/>}

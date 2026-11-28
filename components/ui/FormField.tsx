@@ -1,0 +1,1 @@
+import type{InputHTMLAttributes,ReactNode}from'react';export function FormField({label,children}:{label:string;children:ReactNode}){return <label className="bp-field"><span>{label}</span>{children}</label>}export function TextInput(p:InputHTMLAttributes<HTMLInputElement>){return <input className="bp-input" {...p}/>}

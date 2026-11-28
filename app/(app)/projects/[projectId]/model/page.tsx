@@ -1,0 +1,1 @@
+import ModelV10 from '@/features/studies/ModelV10';export default function Page(){return <ModelV10/>}

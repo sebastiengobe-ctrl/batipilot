@@ -1,14 +1,17 @@
-﻿'use client';
+'use client';
 
 import { usePathname } from 'next/navigation';
 
 const labels: Record<string, string> = {
   dashboard: 'Accueil',
   projects: 'Chantiers',
-  tasks: 'Tâches',
+  tasks: 'T�ches',
   planning: 'Planning',
   'follow-up': 'Suivi',
   companies: 'Entreprises',
+  prospects: 'Prospects',
+  documents: 'Documents',
+  search: 'Recherche',
   organization: 'Mon cabinet',
 };
 
@@ -25,7 +28,7 @@ export function TopBar() {
       </div>
       <div className="bp-topbar__actions">
         <button type="button" className="bp-search-button" aria-label="Rechercher">
-          <span aria-hidden="true">⌕</span>
+          <span aria-hidden="true">?</span>
           <span>Rechercher</span>
           <kbd>/</kbd>
         </button>

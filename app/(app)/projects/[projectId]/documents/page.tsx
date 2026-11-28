@@ -1,0 +1,1 @@
+import {EmptyState,PageHeader} from '@/components/ui'; export default function Page(){return <><PageHeader title='documents' description='Module BatiPilot V10.1'/><EmptyState title='Module en migration' description='La navigation cible est en place. Le workflow métier sera branché dans le lot correspondant.'/></>}

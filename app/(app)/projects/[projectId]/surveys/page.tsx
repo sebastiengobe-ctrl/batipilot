@@ -1,0 +1,1 @@
+import SurveysV10 from '@/features/site/SurveysV10';export default function Page(){return <SurveysV10/>}

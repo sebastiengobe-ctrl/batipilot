@@ -1,4 +1,4 @@
-﻿import type { ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { Card } from './Card';
 
 export function EmptyState({ title, description, action }: { title: string; description: string; action?: ReactNode }) {

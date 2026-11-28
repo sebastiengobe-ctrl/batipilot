@@ -1,0 +1,1 @@
+import PhotosV10 from '@/features/site/PhotosV10';export default function Page(){return <PhotosV10/>}

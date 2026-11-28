@@ -1,0 +1,1 @@
+import FeesV10 from '@/features/finance/FeesV10';export default async function Page({params}:{params:Promise<{projectId:string}>}){const{projectId}=await params;return <FeesV10 projectId={projectId}/>}

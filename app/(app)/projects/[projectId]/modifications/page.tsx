@@ -1,0 +1,1 @@
+import ModificationsV10 from '@/features/contracts/ModificationsV10';export default function Page(){return <ModificationsV10/>}

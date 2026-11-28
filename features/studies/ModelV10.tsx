@@ -1,0 +1,2 @@
+import{Badge,Card,PageHeader}from'@/components/ui';
+export default function ModelV10(){return <><PageHeader title="Maquette / IFC" description="Socle d'intégration de la maquette numérique"/><div className="bp-dashboard-grid"><Card><h2>IFC minimum viable</h2><p>Architecture préparée pour l'import IFC/IFCZIP, la visualisation, les propriétés et les quantités.</p><Badge tone="warning">Connecteur IFC à finaliser</Badge></Card><Card><h2>Objectif Lot 2</h2><p>Le BIM reste isolé du chemin critique : les études, estimations et DPGF fonctionnent sans maquette.</p></Card></div></>}

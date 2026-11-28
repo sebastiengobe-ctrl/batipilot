@@ -1,0 +1,1 @@
+import ContractsV10 from '@/features/contracts/ContractsV10';export default async function Page({params}:{params:Promise<{projectId:string}>}){const{projectId}=await params;return <ContractsV10 projectId={projectId}/>}

@@ -1,0 +1,2 @@
+import type{ReactNode}from'react';import{ProjectNavigation}from'@/components/layout/ProjectNavigation';import{ProjectHeaderV10}from'@/components/layout/ProjectHeaderV10';
+export default async function ProjectLayout({children,params}:{children:ReactNode;params:Promise<{projectId:string}>}){const{projectId}=await params;return <><ProjectHeaderV10 id={projectId}/><div className="bp-project-frame"><ProjectNavigation id={projectId}/><section className="bp-project-body">{children}</section></div></>}

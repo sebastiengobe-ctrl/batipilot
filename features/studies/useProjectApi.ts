@@ -1,0 +1,3 @@
+'use client';
+import{useEffect,useState}from'react';
+export function useProjectApi<T>(url:string, fallback:T){const[data,setData]=useState<T>(fallback),[loading,setLoading]=useState(true),[error,setError]=useState('');useEffect(()=>{fetch(url,{cache:'no-store'}).then(async r=>{const b=await r.json();if(!r.ok)throw new Error(b?.error??`Erreur ${url}`);return b}).then(setData).catch(e=>setError(e instanceof Error?e.message:'Erreur')).finally(()=>setLoading(false))},[url]);return{data,loading,error}}

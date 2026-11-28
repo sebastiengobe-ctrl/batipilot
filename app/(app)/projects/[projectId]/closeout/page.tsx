@@ -1,0 +1,1 @@
+import CloseoutV10 from '@/features/reception/CloseoutV10';export default function Page(){return <CloseoutV10/>}
