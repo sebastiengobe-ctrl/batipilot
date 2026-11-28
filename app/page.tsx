@@ -1,1 +1,5 @@
-import App from '@/components/BatiPilotApp';export default function Page(){return <App/>}
+import { redirect } from 'next/navigation';
+
+export default function HomePage() {
+  redirect('/dashboard');
+}
